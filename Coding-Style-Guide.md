@@ -1,6 +1,6 @@
 We use the Airbnb JavaScript style guide with the following overides:
 
-`{
+```{
   "root": true,
   "extends": ["airbnb-base", "plugin:react/recommended"],
   "env": {
@@ -51,4 +51,4 @@ We use the Airbnb JavaScript style guide with the following overides:
     }]
   }
 }
-`
+```
